@@ -1,1 +1,1 @@
-Copyright © 2015 kspviswa | Licensed under [Licensed under MIT Opensource License](http://choosealicense.com/licenses/mit/)
+Copyright © 2015 kspviswa | Released under [Licensed under MIT Opensource License](http://choosealicense.com/licenses/mit/)
